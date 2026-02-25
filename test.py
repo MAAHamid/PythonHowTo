@@ -41,12 +41,10 @@ from typing import List
 #             median = merged_array[mid]
 #         return median
 
-
 # print(Solution().findMedianSortedArrays(nums1, nums2))
             
 ########################################################
 
-# from typing import List
 # height = [1,8,6,2,5,4,8,3,7]
 
 # class Solution:
