@@ -64,7 +64,58 @@ from typing import List
 
 ########################################################
 
-nums = [-1,0,1,2,-1,-4]
+# class Solution:
+#     def threeSum(self, nums: List[int]) -> List[List[int]]:
+#         nums.sort()
+#         sol=[]
+
+#         for i in range(len(nums)):
+#             lp=i+1
+#             rp=len(nums)-1
+#             while rp > lp:
+#                 if nums[i]+nums[lp]+nums[rp] > 0:
+#                     rp -=1
+#                 elif nums[i]+nums[lp]+nums[rp] < 0:
+#                     lp +=1
+#                 elif nums[i]+nums[lp]+nums[rp] == 0:
+#                     if [nums[i],nums[lp],nums[rp]] not in sol: sol.append([nums[i],nums[lp],nums[rp]])
+#                     rp -=1; lp +=1
+#                 elif rp-lp==1: break
+#         return sol
+
+# print(Solution().threeSum(nums))
+
+########################################################
+
+# class Solution:
+#     def longestCommonPrefix(self, strs: List[str]) -> str:
+#         p, lprefix =0, ""
+#         for prefix in strs[0]:
+#             i = 1
+#             while i <= len(strs)-1 and p <= len(strs[i])-1:
+#                 char = strs[i][p]
+#                 if char == prefix: i+=1
+#                 else: break
+#             if i == len(strs) and prefix not in lprefix:
+#                 lprefix+=prefix
+#             p+=1
+#         return lprefix
+# print(Solution().longestCommonPrefix(strs))
+
+########################################################
+
+# class Solution:
+#     def longestCommonPrefix(self, strs: List[str]) -> str:
+#         if not strs: return ""
+#         min_len = min(len(s) for s in strs)
+#         for i in range(min_len):
+#             char = strs[0][i]
+#             for s in strs[1:]:
+#                 if char != s[i]:
+#                     return s[0][:i]
+#         return s[0][:min_len]
+
+########################################################
 
 class Solution:
     def threeSum(self, nums: List[int]) -> List[List[int]]:
@@ -84,5 +135,5 @@ class Solution:
                     rp -=1; lp +=1
                 elif rp-lp==1: break
         return sol
-
+    
 print(Solution().threeSum(nums))
